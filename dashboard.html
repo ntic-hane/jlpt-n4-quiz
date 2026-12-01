@@ -7454,7 +7454,7 @@ async function devAct(label, fn){
   catch(e){ D.msg = "うまくいきませんでした: " + (e && e.message ? e.message : e); }
   D.status = "idle";
   await devLoad(true);
-  if(dashState.students && typeof loadDashboardData === "function"){ /* students.pc_allowed は次回の再読み込みで更新 */ }
+  if(dashState.students && typeof loadDashboardData === "function"){ /* noop */ }
 }
 function devStudentLabel(st){
   if(!st) return "(不明)";
@@ -7639,7 +7639,7 @@ function renderDevicesTab(scope){
   const st = el('<div style="font-size:13.5px;line-height:1.8;color:var(--text-sub);"></div>');
   st.innerHTML = "<div><b>制限の開始日時:</b> " + (D.cfg ? escapeHtml(devJst(D.cfg.enforce_from)) + "（日本時間）" : "不明") +
     " → <b style='color:" + (enforced ? "#b91c1c" : "#b45309") + "'>" + (enforced ? "制限中（登録外の端末は使えません）" : "まだ制限していません（記録だけ）") + "</b></div>" +
-    "<div>登録中の端末: <b>" + D.devices.length + "</b> 台（スマホ " + D.devices.filter(d=>d.kind==="phone").length + " / PC " + D.devices.filter(d=>d.kind==="pc").length + "）　PC許可済みの実習生: <b>" + students.filter(s=>s.pc_allowed).length + "</b> 人</div>";
+    "<div>登録中の端末: <b>" + D.devices.length + "</b> 台（スマホ " + D.devices.filter(d=>d.kind==="phone").length + " / PC " + D.devices.filter(d=>d.kind==="pc").length + "）</div>";
   head.appendChild(st);
   if(D.msg){ const m = el('<div style="margin-top:8px;font-size:13px;color:#0f766e;font-weight:600;"></div>'); m.textContent = D.msg; head.appendChild(m); }
   if(scope.isSuper){
@@ -7692,14 +7692,12 @@ function renderDevicesTab(scope){
     lb.appendChild(ck); lb.appendChild(document.createTextNode(label)); fRow.appendChild(lb);
   };
   mkChk("登録外の端末で試した人だけ", "onlyAtt");
-  mkChk("PC許可の人だけ", "onlyPc");
   mkChk("スマホ未登録の人だけ", "onlyNoPhone");
   sc.appendChild(fRow);
 
   // 実習生ごとにまとめる
   const per = {};
   D.devices.forEach(d=>{ (per[d.student_id] = per[d.student_id] || { phone:null, pc:null })[d.kind] = d; });
-  students.filter(s=>s.pc_allowed).forEach(s=>{ per[s.id] = per[s.id] || { phone:null, pc:null }; });
   // 企業を選んだときは、その企業の在籍者を全員出す(まだ登録していない人も見えるように)
   if(D.company){
     students.filter(s=>s.company_id === D.company && s.status === "active").forEach(s=>{ per[s.id] = per[s.id] || { phone:null, pc:null }; });
@@ -7711,7 +7709,6 @@ function renderDevicesTab(scope){
   const hit = lines.filter(l=>{
     if(D.company && !(l.st && l.st.company_id === D.company)) return false;
     if(D.onlyAtt && !(recentAtt[l.id] || []).length) return false;
-    if(D.onlyPc && !(l.st && l.st.pc_allowed)) return false;
     if(D.onlyNoPhone && l.dv.phone) return false;
     if(!q) return true;
     const code = (l.dv.phone ? String(l.dv.phone.device_id||"").slice(-6) : "") + " " + (l.dv.pc ? String(l.dv.pc.device_id||"").slice(-6) : "");
@@ -7726,45 +7723,60 @@ function renderDevicesTab(scope){
   hit.forEach(l=>{
     const tr = document.createElement("tr");
     const att = recentAtt[l.id] || [];
-    const pcOk = !!(l.st && l.st.pc_allowed);
-    tr.innerHTML = "<td>" + escapeHtml(devStudentLabel(l.st)) + (pcOk ? " <span style='font-size:11px;background:#dcfce7;color:#166534;padding:1px 6px;border-radius:99px;'>PC許可</span>" : "") + "</td><td>" + cell(l.dv.phone) + "</td><td>" + cell(l.dv.pc) + "</td><td>" +
+    tr.innerHTML = "<td>" + escapeHtml(devStudentLabel(l.st)) + "</td><td>" + cell(l.dv.phone) + "</td><td>" + cell(l.dv.pc) + "</td><td>" +
       (att.length ? "<b style='color:#b91c1c;'>" + att.length + "</b>" : "0") + "</td>";
     const td = document.createElement("td"); td.style.whiteSpace = "nowrap";
     if(canEdit){
       const mk = (txt, fn, dis)=>{ const b = document.createElement("button"); b.textContent = txt; b.style.cssText = "margin:2px;padding:6px 10px;font-size:12px;"; if(dis){ b.disabled = true; } b.onclick = fn; td.appendChild(b); };
       mk("スマホ解除", ()=>{ if(confirm(devStudentLabel(l.st) + " のスマホ登録を解除します。次にログインした端末が新しい登録になります。") ) devAct("スマホを解除", ()=>devRpc("admin_revoke_devices",{ p_student_id:l.id, p_kind:"phone" })); }, !l.dv.phone);
       mk("PC解除", ()=>{ if(confirm(devStudentLabel(l.st) + " のPC登録を解除します。") ) devAct("PCを解除", ()=>devRpc("admin_revoke_devices",{ p_student_id:l.id, p_kind:"pc" })); }, !l.dv.pc);
-      mk(pcOk ? "PC許可をやめる" : "PCを許可", ()=>{
-        const next = !pcOk;
-        if(confirm(devStudentLabel(l.st) + (next ? " にPCの利用を許可します。" : " のPC許可をやめます（登録済みのPCも解除されます）。"))){
-          devAct(next ? "PCを許可" : "PC許可をやめ", async ()=>{ await devRpc("admin_set_pc_allowed",{ p_student_id:l.id, p_allowed:next }); if(l.st) l.st.pc_allowed = next; });
-        }
-      });
     }
     tr.appendChild(td); tb.appendChild(tr);
   });
   tbl.appendChild(tb); t.appendChild(tbl);
   if(!hit.length) sc.appendChild(el('<div style="font-size:13.5px;color:var(--text-sub);">該当する実習生はいません。</div>'));
   sc.appendChild(t);
-  sc.appendChild(el('<div style="margin-top:8px;font-size:12px;color:var(--text-sub);">企業を選ぶと、その企業の在籍者を全員表示します（未登録の人も含む）。企業を選ばないときは、登録のある人・PC許可の人・ログインを断られた人を表示（最大200件）。「登録外の端末数」が多い人は、IDの使い回しの疑いがあります（試した端末の数）。</div>'));
+  sc.appendChild(el('<div style="margin-top:8px;font-size:12px;color:var(--text-sub);">企業を選ぶと、その企業の在籍者を全員表示します（未登録の人も含む）。企業を選ばないときは、登録のある人・ログインを断られた人を表示（最大200件）。「登録外の端末数」が多い人は、IDの使い回しの疑いがあります（試した端末の数）。</div>'));
   wrap.appendChild(sc);
 
-  // 最近の記録
+  // 登録外の端末でログインしようとした記録(月ごとに折りたたみ。いちばん新しい月だけ最初から開く)
   const ac = el('<div class="card"></div>');
-  const at = el('<div class="card-title"></div>'); at.textContent = "最近、登録外の端末でログインしようとした記録（新しい順・30件）";
+  const at = el('<div class="card-title"></div>'); at.textContent = "登録外の端末でログインしようとした記録（月ごと・新しい順）";
   ac.appendChild(at);
   const rs = { phone_limit:"2台目のスマホ", pc_not_allowed:"PC（許可なし）", pc_limit:"2台目のPC" };
-  if(!D.attempts.length) ac.appendChild(el('<div style="font-size:13.5px;color:var(--text-sub);">まだありません。</div>'));
+  const attAll = D.attempts.filter(a=> !D.company || (byId[a.student_id] && byId[a.student_id].company_id === D.company));
+  if(!attAll.length) ac.appendChild(el('<div style="font-size:13.5px;color:var(--text-sub);">まだありません。</div>'));
   else{
-    const t2 = el('<div class="table-scroll"></div>'); const tb2 = document.createElement("table");
-    tb2.innerHTML = "<thead><tr><th>最後の日時</th><th>実習生</th><th>内容</th><th>回数</th><th>端末コード</th></tr></thead>";
-    const b2 = document.createElement("tbody");
-    D.attempts.filter(a=> !D.company || (byId[a.student_id] && byId[a.student_id].company_id === D.company)).slice(0,30).forEach(a=>{
-      const tr = document.createElement("tr");
-      tr.innerHTML = "<td>" + escapeHtml(devJst(a.last_seen_at)) + "</td><td>" + escapeHtml(devStudentLabel(byId[a.student_id])) + "</td><td>" + escapeHtml(rs[a.reason] || a.reason || "") + "</td><td>" + (a.times||1) + "</td><td>" + escapeHtml(String(a.device_id||"").slice(-6).toUpperCase()) + "</td>";
-      b2.appendChild(tr);
+    if(!D.attOpen) D.attOpen = {};
+    const monthOf = (iso)=>{ const d = new Date(new Date(iso).getTime() + 9*3600*1000); return d.getUTCFullYear() + "-" + String(d.getUTCMonth()+1).padStart(2,"0"); };
+    const groups = {};
+    attAll.forEach(a=>{ const k = monthOf(a.last_seen_at); (groups[k] = groups[k] || []).push(a); });
+    const keys = Object.keys(groups).sort().reverse();
+    ac.appendChild(el('<div style="font-size:12px;color:var(--text-sub);margin-bottom:8px;">月ごとに、開いたり閉じたりできます（月は「最後に試した日時」で分けています）。</div>'));
+    keys.forEach((k, idx)=>{
+      const arr = groups[k].slice().sort((x,y)=> new Date(y.last_seen_at) - new Date(x.last_seen_at));
+      const people = new Set(arr.map(a=>a.student_id)).size;
+      const times = arr.reduce((n,a)=> n + (a.times||1), 0);
+      const det = document.createElement("details");
+      det.style.cssText = "border:1px solid #e2e8f0;border-radius:10px;margin-bottom:8px;background:#fff;";
+      det.open = (k in D.attOpen) ? !!D.attOpen[k] : idx === 0;
+      det.ontoggle = ()=>{ D.attOpen[k] = det.open; };
+      const sum = document.createElement("summary");
+      sum.style.cssText = "cursor:pointer;padding:10px 12px;font-size:14px;";
+      const p = k.split("-");
+      sum.innerHTML = "<b>" + p[0] + "年" + (+p[1]) + "月</b>　<span style='color:#475569;font-size:13px;'>" + arr.length + "件・" + people + "人・のべ" + times + "回</span>";
+      det.appendChild(sum);
+      const t2 = el('<div class="table-scroll" style="padding:0 8px 8px;"></div>'); const tb2 = document.createElement("table");
+      tb2.innerHTML = "<thead><tr><th>最後の日時</th><th>実習生</th><th>内容</th><th>回数</th><th>端末コード</th></tr></thead>";
+      const b2 = document.createElement("tbody");
+      arr.forEach(a=>{
+        const tr = document.createElement("tr");
+        tr.innerHTML = "<td>" + escapeHtml(devJst(a.last_seen_at)) + "</td><td>" + escapeHtml(devStudentLabel(byId[a.student_id])) + "</td><td>" + escapeHtml(rs[a.reason] || a.reason || "") + "</td><td>" + (a.times||1) + "</td><td>" + escapeHtml(String(a.device_id||"").slice(-6).toUpperCase()) + "</td>";
+        b2.appendChild(tr);
+      });
+      tb2.appendChild(b2); t2.appendChild(tb2); det.appendChild(t2);
+      ac.appendChild(det);
     });
-    tb2.appendChild(b2); t2.appendChild(tb2); ac.appendChild(t2);
   }
   wrap.appendChild(ac);
   return wrap;
