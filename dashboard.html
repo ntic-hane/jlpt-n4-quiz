@@ -6988,6 +6988,9 @@ function sortLearnersForDisplay(learners){
     });
   }
   return learners.slice().sort((a,b)=>{
+    // 標準の並びは「区分(技能実習→特定技能)」でまとめてから、期生・号順にする
+    const pa = a.program === "tokutei" ? 1 : 0, pb = b.program === "tokutei" ? 1 : 0;
+    if(pa !== pb) return pa - pb;
     const ka = kiseiSortKey(a), kb = kiseiSortKey(b);
     if(ka !== kb) return ka - kb;
     const ga = goSortKey(a), gb = goSortKey(b);
@@ -7099,7 +7102,28 @@ function renderStudentTableBlock(learners, pageKey, scopeForTable){
   const checkboxHeader = !!scopeForTable.isSuper;
   table.appendChild(buildSortableThead(checkboxHeader));
   const tbody = document.createElement("tbody");
-  pageLearners.forEach(l=> tbody.appendChild(buildLearnerRow(l, scopeForTable)));
+  // 区分でまとめて並べているとき(標準・区分順)は、技能実習と特定技能の両方がいる一覧に限って、区分ごとの見出し行を入れる。
+  const groupByProgram = (!dashState.sortColumn || dashState.sortColumn === "program")
+    && sortedLearners.some(x=> x.program === "tokutei") && sortedLearners.some(x=> x.program !== "tokutei");
+  const progCount = { gino: sortedLearners.filter(x=> x.program !== "tokutei").length, tokutei: sortedLearners.filter(x=> x.program === "tokutei").length };
+  let prevProg = null;
+  pageLearners.forEach(l=>{
+    if(groupByProgram){
+      const pk = l.program === "tokutei" ? "tokutei" : "gino";
+      if(pk !== prevProg){
+        const hr = document.createElement("tr");
+        hr.className = "program-group-row";
+        const td = document.createElement("td");
+        td.colSpan = HEADER_DEFS.length + (checkboxHeader ? 1 : 0);
+        td.style.cssText = "background:#f1f5f9;color:#334155;font-weight:700;font-size:13px;padding:8px 12px;border-top:2px solid #cbd5e1;";
+        td.textContent = (pk === "tokutei" ? "特定技能" : "技能実習") + "（" + progCount[pk] + "人）";
+        hr.appendChild(td);
+        tbody.appendChild(hr);
+        prevProg = pk;
+      }
+    }
+    tbody.appendChild(buildLearnerRow(l, scopeForTable));
+  });
   table.appendChild(tbody);
   body.appendChild(table);
 
