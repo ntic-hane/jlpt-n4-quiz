@@ -5521,7 +5521,7 @@ function renderDashboard(){
 
     const sortSelect = document.createElement("select");
     sortSelect.style.cssText = selStyle;
-    [["","並び順：標準（期生・号）"],["nationality","並び順：国籍→区分→期生"],["program","並び順：区分→国籍→期生"]].forEach(([v,t])=>{
+    [["","並び順：標準（区分→国籍→期生）"],["nationality","並び順：国籍→区分→期生"],["program","並び順：区分→国籍→期生"]].forEach(([v,t])=>{
       const o = document.createElement("option"); o.value = v; o.textContent = t;
       if((dashState.sortColumn||"") === v) o.selected = true;
       sortSelect.appendChild(o);
@@ -6988,9 +6988,12 @@ function sortLearnersForDisplay(learners){
     });
   }
   return learners.slice().sort((a,b)=>{
-    // 標準の並びは「区分(技能実習→特定技能)」でまとめてから、期生・号順にする
+    // 標準の並びは「区分(技能実習→特定技能)」→「国籍」でまとめてから、期生・号順にする
     const pa = a.program === "tokutei" ? 1 : 0, pb = b.program === "tokutei" ? 1 : 0;
     if(pa !== pb) return pa - pb;
+    // 同じ区分の中では国籍でまとめる(国籍が不明な人は最後)
+    const na = a.nationality || "ﾟ", nb = b.nationality || "ﾟ";
+    if(na !== nb) return na < nb ? -1 : 1;
     const ka = kiseiSortKey(a), kb = kiseiSortKey(b);
     if(ka !== kb) return ka - kb;
     const ga = goSortKey(a), gb = goSortKey(b);
