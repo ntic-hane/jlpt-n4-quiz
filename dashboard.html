@@ -51,6 +51,10 @@
    html 側にも指定して横スクロールを止める。これが無いと、画面幅を超える要素が
    あったときにページ全体が縮小表示され、文字が小さく(あるいは拡大されたように)見える。 */
 html{width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%;}
+/* iPhone(Safari)は、文字サイズが16px未満の入力欄・選択欄をタップすると、画面を自動で拡大し、閉じても元に戻らない。
+   スマホ・タブレットでは入力系を16pxにして、拡大されないようにする(2026/12/22) */
+@media (max-width: 1100px){ input, select, textarea{ font-size:16px !important; } }
+@supports (-webkit-touch-callout: none){ input, select, textarea{ font-size:16px !important; } }
 body{margin:0;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,-apple-system,sans-serif;
   background:var(--bg);color:var(--text-main);-webkit-font-smoothing:antialiased;
   overflow-x:hidden;width:100%;}
@@ -989,6 +993,45 @@ async function checkMaintenanceBanner(){
 
 let session = null; // {access_token, refresh_token, expires_at, loginId, email}
 
+// ---- ログインの保持(2026/12/22) ----
+// 以前は開き直すたびにログインIDとパスワードの入力が必要だった。
+// ログイン後は「更新用の鍵(refresh_token)」だけをこの端末に保存し、次に開いたとき自動でログイン状態に戻す。
+// パスワード自体は保存しない。ログアウトすると保存も消える。
+const DASH_SESSION_KEY = "ntic_dash_session_v1";
+function persistSession(){
+  try{
+    if(session && session.refresh_token){
+      localStorage.setItem(DASH_SESSION_KEY, JSON.stringify({ refresh_token: session.refresh_token, loginId: session.loginId, email: session.email }));
+    }
+  }catch(e){ /* 保存できない端末では、従来どおり毎回ログイン */ }
+}
+function clearStoredSession(){ try{ localStorage.removeItem(DASH_SESSION_KEY); }catch(e){} }
+async function restoreStoredSession(){
+  let saved = null;
+  try{ saved = JSON.parse(localStorage.getItem(DASH_SESSION_KEY) || "null"); }catch(e){ saved = null; }
+  if(!saved || !saved.refresh_token) return false;
+  try{
+    const res = await fetch(SUPABASE_URL + "/auth/v1/token?grant_type=refresh_token", {
+      method: "POST",
+      headers: { "apikey": SUPABASE_KEY, "Content-Type": "application/json" },
+      body: JSON.stringify({ refresh_token: saved.refresh_token })
+    });
+    const data = await res.json();
+    if(!res.ok || !data.access_token){
+      // 鍵が無効(パスワード変更・停止・期限切れなど)のときだけ保存を消して、通常のログイン画面へ
+      if(res.status === 400 || res.status === 401 || res.status === 403) clearStoredSession();
+      return false;
+    }
+    session = { access_token: data.access_token, refresh_token: data.refresh_token || saved.refresh_token,
+      expires_at: Date.now() + (data.expires_in || 3600) * 1000,
+      loginId: saved.loginId, email: saved.email };
+    const pl = decodeJwt(session.access_token);
+    session.mustChangePassword = !!(pl.user_metadata && pl.user_metadata.must_change_password);
+    persistSession();
+    return true;
+  }catch(e){ return false; /* 通信できないときは保存を残し、ログイン画面を出す */ }
+}
+
 function el(html){ const d=document.createElement("div"); d.innerHTML=html; return d.firstElementChild; }
 
 // ---- 企業の検索窓(2026/10/7追加) ----
@@ -1211,28 +1254,36 @@ function renderLogin(){
   err.className = "errormsg"; err.style.display = "none";
   card.appendChild(err);
 
+  // iPhone(Safari)の「パスワードを保存」「自動入力」は、<form>になっている入力欄にしか出ない。
+  // 以前は<form>なしで作っていたため保存の確認が出なかった。入力欄とボタンを<form>に入れる(2026/12/22)
+  const form = document.createElement("form");
+  form.setAttribute("autocomplete", "on");
+  form.onsubmit = (e)=>{ e.preventDefault(); doLogin(); };
+  card.appendChild(form);
+
   // 入力欄は「ログインID」に一本化する。NTIC管理者は今まで通り本物のメールアドレスを、
   // 企業担当者は発行されたログインID(NTIC-OWNER-xxxxxx等)を、同じ欄に入力する。
   // 実際の変換・判定は loginIdToEmail() が行う。
   const idLabel = document.createElement("div");
   idLabel.className = "field-label";
   idLabel.textContent = "ログインID";
-  card.appendChild(idLabel);
+  form.appendChild(idLabel);
   const loginIdInput = document.createElement("input");
-  loginIdInput.type = "text"; loginIdInput.autocomplete = "username";
+  loginIdInput.type = "text"; loginIdInput.autocomplete = "username"; loginIdInput.name = "username";
+  loginIdInput.setAttribute("autocapitalize","none"); loginIdInput.setAttribute("autocorrect","off"); loginIdInput.spellcheck = false;
   loginIdInput.placeholder = "";
-  card.appendChild(loginIdInput);
+  form.appendChild(loginIdInput);
 
   const pwLabel = document.createElement("div");
   pwLabel.className = "field-label";
   pwLabel.textContent = "パスワード";
-  card.appendChild(pwLabel);
+  form.appendChild(pwLabel);
   const pw = document.createElement("input");
-  pw.type = "password"; pw.autocomplete = "current-password";
-  card.appendChild(pw);
+  pw.type = "password"; pw.autocomplete = "current-password"; pw.name = "password";
+  form.appendChild(pw);
 
   const btn = document.createElement("button");
-  btn.className = "primary"; btn.style.width="100%"; btn.textContent = "ログイン";
+  btn.type = "submit"; btn.className = "primary"; btn.style.width="100%"; btn.textContent = "ログイン";
   const doLogin = async ()=>{
     btn.disabled = true; btn.textContent = "ログイン中...";
     err.style.display = "none";
@@ -1257,6 +1308,7 @@ function renderLogin(){
       // (JWTのuser_metadataに、発行・リセット時に立てたmust_change_passwordフラグが入っている)
       const loginPayload = decodeJwt(session.access_token);
       session.mustChangePassword = !!(loginPayload.user_metadata && loginPayload.user_metadata.must_change_password);
+      persistSession();
       render();
     }catch(e){
       err.textContent = "通信エラーが発生しました。ネットワーク接続を確認してください。";
@@ -1264,10 +1316,8 @@ function renderLogin(){
       btn.disabled = false; btn.textContent = "ログイン";
     }
   };
-  btn.onclick = doLogin;
-  // パスワード欄でEnterキーを押してもログインできるようにする(index.html側と同じ挙動)
-  pw.onkeydown = (e)=>{ if(e.key === "Enter") doLogin(); };
-  card.appendChild(btn);
+  // Enterキーでのログインも、<form>の送信として動く
+  form.appendChild(btn);
   wrap.appendChild(card);
   return wrap;
 }
@@ -2229,6 +2279,7 @@ async function refreshSessionIfNeeded(){
       session.access_token = data.access_token;
       session.refresh_token = data.refresh_token || session.refresh_token;
       session.expires_at = Date.now() + (data.expires_in || 3600) * 1000;
+      persistSession();
     }
     // 失敗した場合は何もしない(次のリクエストが401になった際、既存の再ログイン導線に任せる)
   }catch(e){ /* ネットワークエラー等。同上 */ }
@@ -2250,7 +2301,7 @@ async function fetchAll(table, params){
     res = await doFetch();
   }
   if(!res.ok){
-    if(res.status === 401){ session = null; render(); }
+    if(res.status === 401){ session = null; clearStoredSession(); render(); }
     throw new Error("fetch failed: " + table);
   }
   return res.json();
@@ -2278,7 +2329,7 @@ async function fetchAllPaged(table, params){
       res = await doFetch();
     }
     if(!res.ok){
-      if(res.status === 401){ session = null; render(); }
+      if(res.status === 401){ session = null; clearStoredSession(); render(); }
       throw new Error("fetch failed: " + table);
     }
     const rows = await res.json();
@@ -2702,7 +2753,7 @@ async function fetchRpcPaged(name, args, order){
       res = await doFetch();
     }
     if(!res.ok){
-      if(res.status === 401){ session = null; render(); }
+      if(res.status === 401){ session = null; clearStoredSession(); render(); }
       throw new Error("rpc failed: " + name);
     }
     const rows = await res.json();
@@ -2913,7 +2964,7 @@ function openHelpMail(){
 // ログアウト(以前はアバターのクリック処理の中に直接書かれていた。メニューからも使うため共通化)
 function doLogout(){
   if(!confirm("ログアウトしますか？")) return;
-  session = null;
+  session = null; clearStoredSession();
   dashState = { loading:true, error:null, progress:[], exams:[], activity:[], companies:[], roster:[], students:[], dailySummary:[], workplaces:[], studentWorkplaces:[], studentPeriods:[], companyUserInfo: undefined, companyFilter:"", workplaceFilter:"", selectedLearner:null, expandedCompanies:{}, expandedWorkplaces:{}, studentPageByWorkplace:{}, sortColumn:null, sortDirection:"asc", companyFlatMode:{}, companyPage:0, activeTab:"overview", learningSubTab:"overview", learningLearnerFilter:"all", learningLearnerSearch:"", learningLearnerPage:0, learningLearnerSortCol:"lastSeen", learningLearnerSortDir:"asc", bulkSelected:{}, bulkInProgress:false, bulkDone:0, bulkTotal:0, bulkResults:null, companyBulkResults:null, companyBulkInProgress:false };
   render();
 }
@@ -7867,7 +7918,8 @@ function escapeHtml(s){
 })();
 
 checkMaintenanceBanner();
-render();
+// 前回のログインが残っていれば自動で戻す(なければログイン画面)
+restoreStoredSession().then(()=>render());
 })();
 
 // ============================================================
