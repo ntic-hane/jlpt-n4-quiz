@@ -7440,7 +7440,9 @@ async function backfillPostRows(path, rows){
 async function backfillLocalToServer(){
   if(!AUTH.session || !AUTH.student) return;
   const sid = AUTH.student.id;
-  const flagKey = "ntic_backfill_v1__" + sid;
+  // v2(2026/12/22): 端末の確認で保存が拒否され、記録が端末にだけ残った人がいたため、もう一度だけ送り直す。
+  // (v1で「送り直し済み」の印が付いていても、v2の印が無ければ、アプリを開いたとき1回だけ実行する。サーバーより端末のほうが多い分だけを送るので、上書きの心配はない)
+  const flagKey = "ntic_backfill_v2__" + sid;
   try{ if(localStorage.getItem(flagKey)) return; }catch(e){ return; }
   const company = AUTH.student.company_id || "";
   const levels = [["n4", ""], ["n3", "_n3"], ["n2", "_n2"]];
