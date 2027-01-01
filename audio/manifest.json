@@ -28731,6 +28731,1923 @@
      "g": 0.869
     }
    ]
+  },
+  "Q832": {
+   "level": "n4",
+   "cat": "kadai",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q832/s01.mp3",
+     "g": 1.042
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q463/s02.mp3",
+     "g": 1.107
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q463/s03.mp3",
+     "g": 0.609
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q463/s04.mp3",
+     "g": 0.957
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q463/s05.mp3",
+     "g": 0.659
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q463/s06.mp3",
+     "g": 1.007
+    }
+   ]
+  },
+  "Q833": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q833/s01.mp3",
+     "g": 1.079
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q463/s02.mp3",
+     "g": 1.107
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q463/s03.mp3",
+     "g": 0.609
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q463/s04.mp3",
+     "g": 0.957
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q463/s05.mp3",
+     "g": 0.659
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q463/s06.mp3",
+     "g": 1.007
+    }
+   ]
+  },
+  "Q834": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q834/s01.mp3",
+     "g": 0.952
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q466/s02.mp3",
+     "g": 0.676
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q466/s03.mp3",
+     "g": 0.911
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q466/s04.mp3",
+     "g": 0.717
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q466/s05.mp3",
+     "g": 0.918
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q466/s06.mp3",
+     "g": 0.634
+    }
+   ]
+  },
+  "Q835": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q835/s01.mp3",
+     "g": 1.051
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q466/s02.mp3",
+     "g": 0.676
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q466/s03.mp3",
+     "g": 0.911
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q466/s04.mp3",
+     "g": 0.717
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q466/s05.mp3",
+     "g": 0.918
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q466/s06.mp3",
+     "g": 0.634
+    }
+   ]
+  },
+  "Q836": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q836/s01.mp3",
+     "g": 1.142
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q470/s02.mp3",
+     "g": 0.657
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q470/s03.mp3",
+     "g": 0.893
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q470/s04.mp3",
+     "g": 0.65
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q470/s05.mp3",
+     "g": 0.845
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q470/s06.mp3",
+     "g": 0.649
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q470/s07.mp3",
+     "g": 0.929
+    }
+   ]
+  },
+  "Q837": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q837/s01.mp3",
+     "g": 0.926
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q470/s02.mp3",
+     "g": 0.657
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q470/s03.mp3",
+     "g": 0.893
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q470/s04.mp3",
+     "g": 0.65
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q470/s05.mp3",
+     "g": 0.845
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q470/s06.mp3",
+     "g": 0.649
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q470/s07.mp3",
+     "g": 0.929
+    }
+   ]
+  },
+  "Q838": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q838/s01.mp3",
+     "g": 0.919
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q471/s02.mp3",
+     "g": 0.741
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q471/s03.mp3",
+     "g": 0.828
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q471/s04.mp3",
+     "g": 0.769
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q471/s05.mp3",
+     "g": 0.719
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q471/s06.mp3",
+     "g": 0.759
+    }
+   ]
+  },
+  "Q839": {
+   "level": "n4",
+   "cat": "kadai",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q839/s01.mp3",
+     "g": 1.086
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q471/s02.mp3",
+     "g": 0.741
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q471/s03.mp3",
+     "g": 0.828
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q471/s04.mp3",
+     "g": 0.769
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q471/s05.mp3",
+     "g": 0.719
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q471/s06.mp3",
+     "g": 0.759
+    }
+   ]
+  },
+  "Q840": {
+   "level": "n4",
+   "cat": "kadai",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q840/s01.mp3",
+     "g": 0.931
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q469/s02.mp3",
+     "g": 1.025
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q469/s03.mp3",
+     "g": 0.812
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q469/s04.mp3",
+     "g": 0.969
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q469/s05.mp3",
+     "g": 0.638
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q469/s06.mp3",
+     "g": 0.887
+    }
+   ]
+  },
+  "Q841": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q841/s01.mp3",
+     "g": 0.926
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q469/s02.mp3",
+     "g": 1.025
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q469/s03.mp3",
+     "g": 0.812
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q469/s04.mp3",
+     "g": 0.969
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q469/s05.mp3",
+     "g": 0.638
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q469/s06.mp3",
+     "g": 0.887
+    }
+   ]
+  },
+  "Q842": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q842/s01.mp3",
+     "g": 1.036
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q480/s02.mp3",
+     "g": 1.423
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q480/s03.mp3",
+     "g": 0.758
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q480/s04.mp3",
+     "g": 0.845
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q480/s05.mp3",
+     "g": 0.78
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q480/s06.mp3",
+     "g": 0.72
+    }
+   ]
+  },
+  "Q843": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q843/s01.mp3",
+     "g": 1.048
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q480/s02.mp3",
+     "g": 1.423
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q480/s03.mp3",
+     "g": 0.758
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q480/s04.mp3",
+     "g": 0.845
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q480/s05.mp3",
+     "g": 0.78
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q480/s06.mp3",
+     "g": 0.72
+    }
+   ]
+  },
+  "Q844": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q844/s01.mp3",
+     "g": 1.083
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q465/s02.mp3",
+     "g": 0.758
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q465/s03.mp3",
+     "g": 1.124
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q465/s04.mp3",
+     "g": 0.674
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q465/s05.mp3",
+     "g": 0.975
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q465/s06.mp3",
+     "g": 0.704
+    }
+   ]
+  },
+  "Q845": {
+   "level": "n4",
+   "cat": "kadai",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q845/s01.mp3",
+     "g": 1.115
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q465/s02.mp3",
+     "g": 0.758
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q465/s03.mp3",
+     "g": 1.124
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q465/s04.mp3",
+     "g": 0.674
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q465/s05.mp3",
+     "g": 0.975
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q465/s06.mp3",
+     "g": 0.704
+    }
+   ]
+  },
+  "Q846": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q846/s01.mp3",
+     "g": 1.071
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q819/s02.mp3",
+     "g": 0.683
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q819/s03.mp3",
+     "g": 0.83
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q819/s04.mp3",
+     "g": 0.595
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q819/s05.mp3",
+     "g": 0.881
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q819/s06.mp3",
+     "g": 0.634
+    }
+   ]
+  },
+  "Q847": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q847/s01.mp3",
+     "g": 1.107
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q819/s02.mp3",
+     "g": 0.683
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q819/s03.mp3",
+     "g": 0.83
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q819/s04.mp3",
+     "g": 0.595
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q819/s05.mp3",
+     "g": 0.881
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q819/s06.mp3",
+     "g": 0.634
+    }
+   ]
+  },
+  "Q848": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q848/s01.mp3",
+     "g": 0.952
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q468/s02.mp3",
+     "g": 0.681
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q468/s03.mp3",
+     "g": 0.887
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q468/s04.mp3",
+     "g": 0.746
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q468/s05.mp3",
+     "g": 0.92
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q468/s06.mp3",
+     "g": 0.651
+    }
+   ]
+  },
+  "Q849": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q849/s01.mp3",
+     "g": 0.991
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q468/s02.mp3",
+     "g": 0.681
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q468/s03.mp3",
+     "g": 0.887
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q468/s04.mp3",
+     "g": 0.746
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q468/s05.mp3",
+     "g": 0.92
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q468/s06.mp3",
+     "g": 0.651
+    }
+   ]
+  },
+  "Q850": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q850/s01.mp3",
+     "g": 0.948
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q464/s02.mp3",
+     "g": 0.679
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q464/s03.mp3",
+     "g": 0.88
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q464/s04.mp3",
+     "g": 0.666
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q464/s05.mp3",
+     "g": 0.806
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q464/s06.mp3",
+     "g": 0.552
+    }
+   ]
+  },
+  "Q851": {
+   "level": "n4",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n4/Q851/s01.mp3",
+     "g": 0.988
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q474/s02.mp3",
+     "g": 0.782
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q474/s03.mp3",
+     "g": 0.556
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n4/Q474/s04.mp3",
+     "g": 1.017
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n4/Q474/s05.mp3",
+     "g": 0.748
+    }
+   ]
+  },
+  "N2-Q262": {
+   "level": "n2",
+   "cat": "kadai",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q262/s01.mp3",
+     "g": 0.936
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q262/s02.mp3",
+     "g": 0.87
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q262/s03.mp3",
+     "g": 0.704
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q262/s04.mp3",
+     "g": 0.956
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q262/s05.mp3",
+     "g": 0.569
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q262/s06.mp3",
+     "g": 0.822
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q262/s07.mp3",
+     "g": 0.652
+    },
+    {
+     "id": "s08",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q262/s08.mp3",
+     "g": 0.824
+    },
+    {
+     "id": "s09",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q262/s09.mp3",
+     "g": 0.593
+    }
+   ]
+  },
+  "N2-Q263": {
+   "level": "n2",
+   "cat": "kadai",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q263/s01.mp3",
+     "g": 1.031
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q263/s02.mp3",
+     "g": 0.813
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q263/s03.mp3",
+     "g": 0.665
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q263/s04.mp3",
+     "g": 0.896
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q263/s05.mp3",
+     "g": 0.594
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q263/s06.mp3",
+     "g": 0.811
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q263/s07.mp3",
+     "g": 0.648
+    },
+    {
+     "id": "s08",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q263/s08.mp3",
+     "g": 0.977
+    },
+    {
+     "id": "s09",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q263/s09.mp3",
+     "g": 0.667
+    }
+   ]
+  },
+  "N2-Q264": {
+   "level": "n2",
+   "cat": "kadai",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q264/s01.mp3",
+     "g": 1.081
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q264/s02.mp3",
+     "g": 0.601
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q264/s03.mp3",
+     "g": 0.835
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q264/s04.mp3",
+     "g": 0.628
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q264/s05.mp3",
+     "g": 0.816
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q264/s06.mp3",
+     "g": 0.625
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q264/s07.mp3",
+     "g": 0.806
+    },
+    {
+     "id": "s08",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q264/s08.mp3",
+     "g": 0.658
+    },
+    {
+     "id": "s09",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q264/s09.mp3",
+     "g": 0.778
+    }
+   ]
+  },
+  "N2-Q265": {
+   "level": "n2",
+   "cat": "kadai",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q265/s01.mp3",
+     "g": 0.917
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q265/s02.mp3",
+     "g": 0.629
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q265/s03.mp3",
+     "g": 0.817
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q265/s04.mp3",
+     "g": 0.465
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q265/s05.mp3",
+     "g": 0.715
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q265/s06.mp3",
+     "g": 0.659
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q265/s07.mp3",
+     "g": 0.873
+    },
+    {
+     "id": "s08",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q265/s08.mp3",
+     "g": 0.692
+    }
+   ]
+  },
+  "N2-Q266": {
+   "level": "n2",
+   "cat": "kadai",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q266/s01.mp3",
+     "g": 1.032
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q266/s02.mp3",
+     "g": 0.623
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q266/s03.mp3",
+     "g": 0.851
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q266/s04.mp3",
+     "g": 0.587
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q266/s05.mp3",
+     "g": 0.854
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q266/s06.mp3",
+     "g": 0.846
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q266/s07.mp3",
+     "g": 0.866
+    },
+    {
+     "id": "s08",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q266/s08.mp3",
+     "g": 0.647
+    },
+    {
+     "id": "s09",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q266/s09.mp3",
+     "g": 1.064
+    }
+   ]
+  },
+  "N2-Q267": {
+   "level": "n2",
+   "cat": "kadai",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q267/s01.mp3",
+     "g": 1.014
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q267/s02.mp3",
+     "g": 1.1
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q267/s03.mp3",
+     "g": 0.639
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q267/s04.mp3",
+     "g": 0.868
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q267/s05.mp3",
+     "g": 0.656
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q267/s06.mp3",
+     "g": 0.777
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q267/s07.mp3",
+     "g": 0.637
+    },
+    {
+     "id": "s08",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q267/s08.mp3",
+     "g": 0.663
+    },
+    {
+     "id": "s09",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q267/s09.mp3",
+     "g": 0.647
+    },
+    {
+     "id": "s10",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q267/s10.mp3",
+     "g": 1.007
+    }
+   ]
+  },
+  "N2-Q268": {
+   "level": "n2",
+   "cat": "kadai",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q268/s01.mp3",
+     "g": 0.932
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q268/s02.mp3",
+     "g": 0.766
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q268/s03.mp3",
+     "g": 0.629
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q268/s04.mp3",
+     "g": 1.037
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q268/s05.mp3",
+     "g": 0.686
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q268/s06.mp3",
+     "g": 0.872
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q268/s07.mp3",
+     "g": 0.683
+    },
+    {
+     "id": "s08",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q268/s08.mp3",
+     "g": 0.71
+    }
+   ]
+  },
+  "N2-Q269": {
+   "level": "n2",
+   "cat": "kadai",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q269/s01.mp3",
+     "g": 1.006
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q269/s02.mp3",
+     "g": 0.628
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q269/s03.mp3",
+     "g": 0.828
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q269/s04.mp3",
+     "g": 0.585
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q269/s05.mp3",
+     "g": 0.789
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q269/s06.mp3",
+     "g": 0.596
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q269/s07.mp3",
+     "g": 0.754
+    },
+    {
+     "id": "s08",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q269/s08.mp3",
+     "g": 0.625
+    }
+   ]
+  },
+  "N2-Q270": {
+   "level": "n2",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q270/s01.mp3",
+     "g": 1.015
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q270/s02.mp3",
+     "g": 0.822
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q270/s03.mp3",
+     "g": 0.617
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q270/s04.mp3",
+     "g": 0.785
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q270/s05.mp3",
+     "g": 0.693
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q270/s06.mp3",
+     "g": 0.836
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q270/s07.mp3",
+     "g": 0.793
+    }
+   ]
+  },
+  "N2-Q271": {
+   "level": "n2",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q271/s01.mp3",
+     "g": 1.115
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q271/s02.mp3",
+     "g": 0.544
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q271/s03.mp3",
+     "g": 1.036
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q271/s04.mp3",
+     "g": 0.576
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q271/s05.mp3",
+     "g": 0.842
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q271/s06.mp3",
+     "g": 0.613
+    }
+   ]
+  },
+  "N2-Q272": {
+   "level": "n2",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q272/s01.mp3",
+     "g": 0.969
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q272/s02.mp3",
+     "g": 0.953
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q272/s03.mp3",
+     "g": 0.552
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q272/s04.mp3",
+     "g": 0.823
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q272/s05.mp3",
+     "g": 0.533
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q272/s06.mp3",
+     "g": 0.984
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q272/s07.mp3",
+     "g": 0.647
+    }
+   ]
+  },
+  "N2-Q273": {
+   "level": "n2",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q273/s01.mp3",
+     "g": 1.146
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q273/s02.mp3",
+     "g": 0.604
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q273/s03.mp3",
+     "g": 0.889
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q273/s04.mp3",
+     "g": 0.56
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q273/s05.mp3",
+     "g": 1.063
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q273/s06.mp3",
+     "g": 0.712
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q273/s07.mp3",
+     "g": 0.935
+    }
+   ]
+  },
+  "N2-Q274": {
+   "level": "n2",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q274/s01.mp3",
+     "g": 1.013
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q274/s02.mp3",
+     "g": 0.639
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q274/s03.mp3",
+     "g": 0.95
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q274/s04.mp3",
+     "g": 0.648
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q274/s05.mp3",
+     "g": 0.862
+    }
+   ]
+  },
+  "N2-Q275": {
+   "level": "n2",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q275/s01.mp3",
+     "g": 1.062
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q275/s02.mp3",
+     "g": 0.995
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q275/s03.mp3",
+     "g": 0.758
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q275/s04.mp3",
+     "g": 0.734
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q275/s05.mp3",
+     "g": 0.653
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q275/s06.mp3",
+     "g": 0.665
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q275/s07.mp3",
+     "g": 0.709
+    }
+   ]
+  },
+  "N2-Q276": {
+   "level": "n2",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q276/s01.mp3",
+     "g": 1.077
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q276/s02.mp3",
+     "g": 0.784
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q276/s03.mp3",
+     "g": 0.673
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q276/s04.mp3",
+     "g": 0.891
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q276/s05.mp3",
+     "g": 0.636
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q276/s06.mp3",
+     "g": 0.85
+    }
+   ]
+  },
+  "N2-Q277": {
+   "level": "n2",
+   "cat": "point",
+   "segs": [
+    {
+     "id": "s01",
+     "kind": "narr",
+     "spk": "N",
+     "file": "n2/N2-Q277/s01.mp3",
+     "g": 1.042
+    },
+    {
+     "id": "s02",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q277/s02.mp3",
+     "g": 0.61
+    },
+    {
+     "id": "s03",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q277/s03.mp3",
+     "g": 0.919
+    },
+    {
+     "id": "s04",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q277/s04.mp3",
+     "g": 0.718
+    },
+    {
+     "id": "s05",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q277/s05.mp3",
+     "g": 1.082
+    },
+    {
+     "id": "s06",
+     "kind": "line",
+     "spk": "F",
+     "file": "n2/N2-Q277/s06.mp3",
+     "g": 0.636
+    },
+    {
+     "id": "s07",
+     "kind": "line",
+     "spk": "M",
+     "file": "n2/N2-Q277/s07.mp3",
+     "g": 0.971
+    }
+   ]
   }
  }
 }
