@@ -6933,6 +6933,1113 @@ const DATA_CHOUKAI_N4_14 = [{"c": "kadai", "q": ["男の人は、まず何をし
 // 端末とSupabase(progress)の学習記録が別の問題に付いてしまう。
 // そのため追加分は「既存361問の採番が終わった後」に採番し、それから各科目の末尾に結合する。
 // 今後さらに追加するときは、この配列の末尾に新しい組を足すこと(途中に入れない)。
+// ============================================================
+// N4 追加問題 第15弾: 聴解20問(2026年1月)。既存の会話を使い回し、問い(状況説明+問い)だけ新しく録る。
+// idは N4_ADDITIONS の採番で Q832〜Q851 が付く(既存の配列の途中には入れない)。
+// 会話の音声は、元の問題のファイルをそのまま使う(manifest.json 側で指定)。
+// ============================================================
+const DATA_CHOUKAI_N4_15 = [
+  {
+    "c": "kadai",
+    "q": [
+      "部下は、何時までに資料を会議室に置きますか。",
+      "By what time does the subordinate put the materials in the meeting room?",
+      "Jam berapa bawahan itu harus menaruh dokumen di ruang rapat?",
+      "Anong oras dapat mailagay ng nasasakupan ang mga papeles sa meeting room?",
+      "ลูกน้องต้องวางเอกสารในห้องประชุมภายในกี่โมง",
+      "လက်အောက်ငယ်သားသည် အစည်းအဝေးခန်းထဲသို့ စာရွက်စာတမ်းများကို ဘယ်အချိန်ထိ ချထားရမည်နည်း။"
+    ],
+    "o": [
+      [
+        "午後2時までに",
+        "By 2 p.m.",
+        "Sampai jam 2 siang",
+        "Hanggang alas-2 ng hapon",
+        "ภายใน 14.00 น.",
+        "ညနေ ၂ နာရီအထိ"
+      ],
+      [
+        "午前10時までに",
+        "By 10 a.m.",
+        "Sampai jam 10 pagi",
+        "Hanggang alas-10 ng umaga",
+        "ภายใน 10.00 น.",
+        "မနက် ၁၀ နာရီအထိ"
+      ],
+      [
+        "午後3時までに",
+        "By 3 p.m.",
+        "Sampai jam 3 sore",
+        "Hanggang alas-3 ng hapon",
+        "ภายใน 15.00 น.",
+        "ညနေ ၃ နာရီအထိ"
+      ],
+      [
+        "午後5時までに",
+        "By 5 p.m.",
+        "Sampai jam 5 sore",
+        "Hanggang alas-5 ng hapon",
+        "ภายใน 17.00 น.",
+        "ညနေ ၅ နာရီအထိ"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "課長は「午後2時までに、それを会議室の机に10部ずつ置いておいてください」と言っています。",
+      "The manager says 'put them on the desks in the meeting room, 10 copies each, by 2 p.m.'",
+      "Kepala bagian berkata 'taruh di meja ruang rapat, masing-masing 10 set, sampai jam 2 siang.'",
+      "Sinabi ng manager na 'ilagay ito sa mesa ng meeting room, tig-10 kopya, hanggang alas-2 ng hapon.'",
+      "หัวหน้าบอกว่า ให้วางเอกสารชุดละ 10 ใบบนโต๊ะในห้องประชุมภายในบ่ายสองโมง",
+      "မန်နေဂျာက ညနေ ၂ နာရီအထိ အစည်းအဝေးခန်းစားပွဲပေါ်တွင် ၁၀ စုံစီ ချထားရန် ပြောသည်။"
+    ],
+    "script": "会社で課長と部下が話しています。部下は、何時までに資料を置きますか。課長：田中さん、来週の会議の資料はもうできましたか。部下：はい、コピーは終わりました。課長：じゃ、午後2時までに、それを会議室の机に10部ずつ置いておいてください。部下：10部ずつですね。分かりました。あ、ホッチキスでとめたほうがいいですか。課長：うん、お願いします。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "資料は、会議室の机に何部ずつ置きますか。",
+      "How many copies of the materials are put on each desk in the meeting room?",
+      "Berapa set dokumen yang ditaruh di setiap meja ruang rapat?",
+      "Ilang kopya ng mga papeles ang ilalagay sa bawat mesa ng meeting room?",
+      "ต้องวางเอกสารบนโต๊ะในห้องประชุมโต๊ะละกี่ชุด",
+      "အစည်းအဝေးခန်းစားပွဲတစ်လုံးစီတွင် စာရွက်စာတမ်း ဘယ်နှစ်စုံစီ ချထားရမည်နည်း။"
+    ],
+    "o": [
+      [
+        "10部",
+        "10 copies",
+        "10 set",
+        "10 kopya",
+        "10 ชุด",
+        "၁၀ စုံ"
+      ],
+      [
+        "5部",
+        "5 copies",
+        "5 set",
+        "5 kopya",
+        "5 ชุด",
+        "၅ စုံ"
+      ],
+      [
+        "15部",
+        "15 copies",
+        "15 set",
+        "15 kopya",
+        "15 ชุด",
+        "၁၅ စုံ"
+      ],
+      [
+        "20部",
+        "20 copies",
+        "20 set",
+        "20 kopya",
+        "20 ชุด",
+        "၂၀ စုံ"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "課長は「10部ずつ置いておいてください」と言っています。",
+      "The manager says 'put 10 copies on each desk'.",
+      "Kepala bagian berkata 'taruh masing-masing 10 set'.",
+      "Sinabi ng manager na 'maglagay ng tig-10 kopya'.",
+      "หัวหน้าบอกว่าให้วางโต๊ะละ 10 ชุด",
+      "မန်နေဂျာက စားပွဲတစ်လုံးစီတွင် ၁၀ စုံစီ ချထားရန် ပြောသည်။"
+    ],
+    "script": "会社で課長と部下が話しています。資料は、会議室の机に何部ずつ置きますか。課長：田中さん、来週の会議の資料はもうできましたか。部下：はい、コピーは終わりました。課長：じゃ、午後2時までに、それを会議室の机に10部ずつ置いておいてください。部下：10部ずつですね。分かりました。あ、ホッチキスでとめたほうがいいですか。課長：うん、お願いします。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "女の人は、山川駅で何番線の電車に乗りますか。",
+      "Which platform's train does the woman take at Yamakawa Station?",
+      "Kereta dari peron berapa yang dinaiki wanita itu di Stasiun Yamakawa?",
+      "Anong platform ng tren ang sasakyan ng babae sa Yamakawa Station?",
+      "ผู้หญิงจะขึ้นรถไฟชานชาลาที่เท่าไรที่สถานียามากาวะ",
+      "အမျိုးသမီးသည် ယာမာကာဝါဘူတာတွင် ဘယ်ရထားလမ်းမှ ရထားစီးမည်နည်း။"
+    ],
+    "o": [
+      [
+        "5番線",
+        "Platform 5",
+        "Peron 5",
+        "Platform 5",
+        "ชานชาลา 5",
+        "ရထားလမ်း ၅"
+      ],
+      [
+        "3番線",
+        "Platform 3",
+        "Peron 3",
+        "Platform 3",
+        "ชานชาลา 3",
+        "ရထားလမ်း ၃"
+      ],
+      [
+        "1番線",
+        "Platform 1",
+        "Peron 1",
+        "Platform 1",
+        "ชานชาลา 1",
+        "ရထားလမ်း ၁"
+      ],
+      [
+        "6番線",
+        "Platform 6",
+        "Peron 6",
+        "Platform 6",
+        "ชานชาลา 6",
+        "ရထားလမ်း ၆"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "駅員は「山川駅で5番線の急行に乗りかえてください」と言っています。3番線は、この駅で乗る電車です。",
+      "The station staff says 'change to the express on platform 5 at Yamakawa'. Platform 3 is the train from this station.",
+      "Petugas stasiun berkata 'pindah ke kereta ekspres peron 5 di Stasiun Yamakawa'. Peron 3 adalah kereta dari stasiun ini.",
+      "Sinabi ng staff na 'lumipat sa express sa platform 5 sa Yamakawa'. Ang platform 3 ay ang tren mula sa istasyong ito.",
+      "พนักงานบอกว่าให้เปลี่ยนไปขึ้นรถด่วนชานชาลา 5 ที่ยามากาวะ ส่วนชานชาลา 3 คือรถที่ขึ้นจากสถานีนี้",
+      "ဘူတာဝန်ထမ်းက ယာမာကာဝါတွင် ရထားလမ်း ၅ ၏ အမြန်ရထားသို့ ပြောင်းစီးရန် ပြောသည်။ ရထားလမ်း ၃ သည် ဤဘူတာမှ စီးရမည့်ရထားဖြစ်သည်။"
+    ],
+    "script": "駅で女の人と駅員が話しています。女の人は、山川駅で何番線の電車に乗りますか。女：すみません、東京駅に行きたいんですが、どの電車に乗ればいいですか。駅員：この駅からは直接行けません。3番線の電車で山川駅まで行って、そこで乗りかえてください。女：山川駅でどの電車ですか。駅員：5番線の急行です。女：分かりました。ありがとうございます。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "女の人は、どこへ行きたいですか。",
+      "Where does the woman want to go?",
+      "Ke mana wanita itu ingin pergi?",
+      "Saan gustong pumunta ng babae?",
+      "ผู้หญิงอยากไปที่ไหน",
+      "အမျိုးသမီးသည် ဘယ်ကိုသွားချင်သနည်း။"
+    ],
+    "o": [
+      [
+        "東京駅",
+        "Tokyo Station",
+        "Stasiun Tokyo",
+        "Tokyo Station",
+        "สถานีโตเกียว",
+        "တိုကျိုဘူတာ"
+      ],
+      [
+        "山川駅",
+        "Yamakawa Station",
+        "Stasiun Yamakawa",
+        "Yamakawa Station",
+        "สถานียามากาวะ",
+        "ယာမာကာဝါဘူတာ"
+      ],
+      [
+        "空港",
+        "The airport",
+        "Bandara",
+        "Paliparan",
+        "สนามบิน",
+        "လေဆိပ်"
+      ],
+      [
+        "会社",
+        "The company",
+        "Kantor",
+        "Kumpanya",
+        "บริษัท",
+        "ကုမ္ပဏီ"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "女の人は「東京駅に行きたいんですが」と言っています。山川駅は乗りかえる駅です。",
+      "The woman says 'I want to go to Tokyo Station'. Yamakawa is where she changes trains.",
+      "Wanita itu berkata 'saya ingin ke Stasiun Tokyo'. Yamakawa adalah tempat berpindah kereta.",
+      "Sinabi ng babae na 'gusto kong pumunta sa Tokyo Station'. Ang Yamakawa ay lilipatan ng tren.",
+      "ผู้หญิงบอกว่าอยากไปสถานีโตเกียว ส่วนยามากาวะเป็นสถานีที่ต้องเปลี่ยนรถ",
+      "အမျိုးသမီးက တိုကျိုဘူတာသို့ သွားချင်သည်ဟု ပြောသည်။ ယာမာကာဝါသည် ပြောင်းစီးရမည့်ဘူတာဖြစ်သည်။"
+    ],
+    "script": "駅で女の人と駅員が話しています。女の人は、どこへ行きたいですか。女：すみません、東京駅に行きたいんですが、どの電車に乗ればいいですか。駅員：この駅からは直接行けません。3番線の電車で山川駅まで行って、そこで乗りかえてください。女：山川駅でどの電車ですか。駅員：5番線の急行です。女：分かりました。ありがとうございます。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "花は、どこで受け取りますか。",
+      "Where will they pick up the flowers?",
+      "Di mana mereka mengambil bunganya?",
+      "Saan nila kukunin ang mga bulaklak?",
+      "จะไปรับดอกไม้ที่ไหน",
+      "ပန်းကို ဘယ်မှာ သွားယူမည်နည်း။"
+    ],
+    "o": [
+      [
+        "駅の前の花屋さん",
+        "The flower shop in front of the station",
+        "Toko bunga di depan stasiun",
+        "Ang flower shop sa harap ng istasyon",
+        "ร้านดอกไม้หน้าสถานี",
+        "ဘူတာရှေ့ရှိ ပန်းဆိုင်"
+      ],
+      [
+        "田中さんの家",
+        "Tanaka's house",
+        "Rumah Tanaka",
+        "Bahay ni Tanaka",
+        "บ้านของทานากะ",
+        "တနကာ၏အိမ်"
+      ],
+      [
+        "ケーキ屋さん",
+        "The cake shop",
+        "Toko kue",
+        "Ang cake shop",
+        "ร้านขนมเค้ก",
+        "ကိတ်မုန့်ဆိုင်"
+      ],
+      [
+        "スーパー",
+        "The supermarket",
+        "Supermarket",
+        "Ang supermarket",
+        "ซูเปอร์มาร์เก็ต",
+        "စူပါမားကတ်"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "女の人は「駅の前の花屋さんで受け取ればいいよ」と言っています。",
+      "The woman says 'you can pick them up at the flower shop in front of the station'.",
+      "Wanita berkata 'ambil saja di toko bunga depan stasiun'.",
+      "Sinabi ng babae na 'kunin mo na lang sa flower shop sa harap ng istasyon'.",
+      "ผู้หญิงบอกว่าให้ไปรับที่ร้านดอกไม้หน้าสถานี",
+      "အမျိုးသမီးက ဘူတာရှေ့ရှိ ပန်းဆိုင်တွင် ယူလိုက်ရုံဖြစ်သည်ဟု ပြောသည်။"
+    ],
+    "script": "友だち二人が話しています。花は、どこで受け取りますか。女：今日の夜、田中さんの誕生日パーティーだよね。男：うん。ケーキは僕が買っていくよ。女：ありがとう。飲み物は私が買うね。男：花は？女：花はもう予約してあるから、駅の前の花屋さんで受け取ればいいよ。男：分かった。じゃ、ケーキを買ってから、花を受け取りに行くよ。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "飲み物は、だれが買いますか。",
+      "Who will buy the drinks?",
+      "Siapa yang akan membeli minuman?",
+      "Sino ang bibili ng inumin?",
+      "ใครจะซื้อเครื่องดื่ม",
+      "ဘယ်သူက ယမကာ/အချိုရည်ဝယ်မည်နည်း။"
+    ],
+    "o": [
+      [
+        "女の人",
+        "The woman",
+        "Wanita itu",
+        "Ang babae",
+        "ผู้หญิง",
+        "အမျိုးသမီး"
+      ],
+      [
+        "男の人",
+        "The man",
+        "Pria itu",
+        "Ang lalaki",
+        "ผู้ชาย",
+        "အမျိုးသား"
+      ],
+      [
+        "田中さん",
+        "Mr./Ms. Tanaka",
+        "Tanaka",
+        "Si Tanaka",
+        "คุณทานากะ",
+        "တနကာ"
+      ],
+      [
+        "花屋さん",
+        "The florist",
+        "Penjual bunga",
+        "Ang florist",
+        "คนขายดอกไม้",
+        "ပန်းသည်"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "女の人が「飲み物は私が買うね」と言っています。ケーキは男の人です。",
+      "The woman says 'I'll buy the drinks'. The man buys the cake.",
+      "Wanita berkata 'minuman aku yang beli'. Kuenya dibeli pria itu.",
+      "Sinabi ng babae na 'ako ang bibili ng inumin'. Ang lalaki ang bibili ng cake.",
+      "ผู้หญิงบอกว่าเธอจะซื้อเครื่องดื่ม ส่วนเค้กผู้ชายเป็นคนซื้อ",
+      "အမျိုးသမီးက ယမကာကို ကျွန်မဝယ်မည်ဟု ပြောသည်။ ကိတ်မုန့်ကို အမျိုးသားက ဝယ်မည်။"
+    ],
+    "script": "友だち二人が話しています。飲み物は、だれが買いますか。女：今日の夜、田中さんの誕生日パーティーだよね。男：うん。ケーキは僕が買っていくよ。女：ありがとう。飲み物は私が買うね。男：花は？女：花はもう予約してあるから、駅の前の花屋さんで受け取ればいいよ。男：分かった。じゃ、ケーキを買ってから、花を受け取りに行くよ。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "女の人は、何を持っていませんか。",
+      "What does the woman not have with her?",
+      "Apa yang tidak dibawa wanita itu?",
+      "Ano ang wala sa babae?",
+      "ผู้หญิงไม่ได้ถืออะไรมา",
+      "အမျိုးသမီးသည် ဘာကို မယူလာသနည်း။"
+    ],
+    "o": [
+      [
+        "写真",
+        "A photo",
+        "Foto",
+        "Litrato",
+        "รูปถ่าย",
+        "ဓာတ်ပုံ"
+      ],
+      [
+        "書類",
+        "The document",
+        "Dokumen",
+        "Dokumento",
+        "เอกสาร",
+        "စာရွက်စာတမ်း"
+      ],
+      [
+        "お金",
+        "Money",
+        "Uang",
+        "Pera",
+        "เงิน",
+        "ငွေ"
+      ],
+      [
+        "ペン",
+        "A pen",
+        "Pulpen",
+        "Ballpen",
+        "ปากกา",
+        "ဘောပင်"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "職員が「写真を持っていますか」と聞き、女の人は「いいえ、持っていません」と答えています。",
+      "The staff asks 'Do you have a photo?' and the woman answers 'No, I don't'.",
+      "Petugas bertanya 'Apakah Anda punya foto?' dan wanita itu menjawab 'Tidak, saya tidak punya'.",
+      "Tinanong ng staff 'May litrato ka ba?' at sumagot ang babae ng 'Wala po'.",
+      "เจ้าหน้าที่ถามว่ามีรูปถ่ายไหม ผู้หญิงตอบว่าไม่มี",
+      "ဝန်ထမ်းက ဓာတ်ပုံပါသလားဟု မေးပြီး အမျိုးသမီးက မပါဟု ဖြေသည်။"
+    ],
+    "script": "市役所で職員と女の人が話しています。女の人は、何を持っていませんか。職員：この書類に、名前と住所を書いてください。女：はい。写真は必要ですか。職員：はい、写真が1枚いります。持っていますか。女：いいえ、持っていません。職員：では、1階に写真の機械があります。写真を撮ってから、もう一度ここに来てください。"
+  },
+  {
+    "c": "kadai",
+    "q": [
+      "女の人は、写真を撮ったあと、どうしますか。",
+      "What will the woman do after taking the photo?",
+      "Apa yang akan dilakukan wanita itu setelah mengambil foto?",
+      "Ano ang gagawin ng babae pagkatapos kumuha ng litrato?",
+      "หลังถ่ายรูปแล้ว ผู้หญิงจะทำอะไร",
+      "ဓာတ်ပုံရိုက်ပြီးနောက် အမျိုးသမီးသည် ဘာလုပ်မည်နည်း။"
+    ],
+    "o": [
+      [
+        "もう一度窓口に来る",
+        "Come back to the counter again",
+        "Kembali lagi ke loket",
+        "Babalik sa counter",
+        "กลับมาที่เคาน์เตอร์อีกครั้ง",
+        "ကောင်တာသို့ ထပ်လာမည်"
+      ],
+      [
+        "書類に住所を書く",
+        "Write her address on the form",
+        "Menulis alamat di formulir",
+        "Isulat ang address sa form",
+        "เขียนที่อยู่ลงในแบบฟอร์ม",
+        "ပုံစံတွင် လိပ်စာရေးမည်"
+      ],
+      [
+        "家に帰る",
+        "Go home",
+        "Pulang ke rumah",
+        "Umuwi",
+        "กลับบ้าน",
+        "အိမ်ပြန်မည်"
+      ],
+      [
+        "2階に行く",
+        "Go to the second floor",
+        "Pergi ke lantai 2",
+        "Pumunta sa 2nd floor",
+        "ไปชั้น 2",
+        "ဒုတိယထပ်သို့ သွားမည်"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "職員は「写真を撮ってから、もう一度ここに来てください」と言っています。",
+      "The staff says 'take the photo, then come here again'.",
+      "Petugas berkata 'setelah mengambil foto, datang lagi ke sini'.",
+      "Sinabi ng staff na 'kumuha ng litrato, tapos bumalik dito'.",
+      "เจ้าหน้าที่บอกว่าถ่ายรูปแล้วให้กลับมาที่นี่อีกครั้ง",
+      "ဝန်ထမ်းက ဓာတ်ပုံရိုက်ပြီးနောက် ဤနေရာသို့ ထပ်လာရန် ပြောသည်။"
+    ],
+    "script": "市役所で職員と女の人が話しています。女の人は、写真を撮ったあと、どうしますか。職員：この書類に、名前と住所を書いてください。女：はい。写真は必要ですか。職員：はい、写真が1枚いります。持っていますか。女：いいえ、持っていません。職員：では、1階に写真の機械があります。写真を撮ってから、もう一度ここに来てください。"
+  },
+  {
+    "c": "kadai",
+    "q": [
+      "修理の人には、だれが連絡しますか。",
+      "Who will contact the repair person?",
+      "Siapa yang akan menghubungi teknisi perbaikan?",
+      "Sino ang makikipag-ugnayan sa repairman?",
+      "ใครจะติดต่อช่างซ่อม",
+      "ပြုပြင်ရေးသမားကို ဘယ်သူက ဆက်သွယ်မည်နည်း။"
+    ],
+    "o": [
+      [
+        "係長",
+        "The section chief",
+        "Kepala seksi",
+        "Ang section chief",
+        "หัวหน้าแผนก",
+        "ဌာနစုမှူး"
+      ],
+      [
+        "作業員",
+        "The worker",
+        "Pekerja",
+        "Ang manggagawa",
+        "พนักงาน",
+        "အလုပ်သမား"
+      ],
+      [
+        "二人で",
+        "Both of them",
+        "Mereka berdua",
+        "Silang dalawa",
+        "ทั้งสองคน",
+        "နှစ်ယောက်လုံး"
+      ],
+      [
+        "会社の人",
+        "Someone from the office",
+        "Orang dari kantor",
+        "Isang tao mula sa opisina",
+        "คนจากบริษัท",
+        "ရုံးမှလူ"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "作業員が「修理の人にも連絡しますか」と聞くと、係長は「それは私がやります」と答えています。",
+      "The worker asks 'Shall I contact the repair person too?' and the chief answers 'I will do that'.",
+      "Pekerja bertanya 'Apakah saya juga menghubungi teknisi?' dan kepala menjawab 'Itu saya yang akan lakukan'.",
+      "Tinanong ng manggagawa 'Ako rin ba ang makikipag-ugnayan sa repairman?' at sumagot ang chief na 'Ako na ang gagawa niyan'.",
+      "พนักงานถามว่าจะติดต่อช่างซ่อมด้วยไหม หัวหน้าตอบว่าเขาจะทำเอง",
+      "အလုပ်သမားက ပြုပြင်ရေးသမားကိုပါ ဆက်သွယ်ရမလားမေးရာ ဌာနစုမှူးက ကျွန်တော်လုပ်မည်ဟု ဖြေသည်။"
+    ],
+    "script": "工場で係長と作業員が話しています。修理の人には、だれが連絡しますか。係長：スズキさん、機械の音がいつもと違いますね。作業員：はい、さっきから気になっていました。係長：すぐ機械を止めて、まず安全を確認してください。そのあと、私を呼んでください。作業員：はい。修理の人にも連絡しますか。係長：それは私がやります。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "機械は、いつもと何が違いますか。",
+      "What is different about the machine from usual?",
+      "Apa yang berbeda dari mesin itu dibanding biasanya?",
+      "Ano ang kakaiba sa makina kumpara sa dati?",
+      "เครื่องจักรผิดปกติจากเดิมอย่างไร",
+      "စက်သည် ပုံမှန်နှင့် ဘာကွာခြားသနည်း။"
+    ],
+    "o": [
+      [
+        "音",
+        "The sound",
+        "Suaranya",
+        "Ang tunog",
+        "เสียง",
+        "အသံ"
+      ],
+      [
+        "色",
+        "The color",
+        "Warnanya",
+        "Ang kulay",
+        "สี",
+        "အရောင်"
+      ],
+      [
+        "におい",
+        "The smell",
+        "Baunya",
+        "Ang amoy",
+        "กลิ่น",
+        "အနံ့"
+      ],
+      [
+        "大きさ",
+        "The size",
+        "Ukurannya",
+        "Ang laki",
+        "ขนาด",
+        "အရွယ်အစား"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "係長は「機械の音がいつもと違いますね」と言っています。",
+      "The chief says 'the sound of the machine is different from usual'.",
+      "Kepala berkata 'suara mesinnya berbeda dari biasanya'.",
+      "Sinabi ng chief na 'kakaiba ang tunog ng makina kaysa dati'.",
+      "หัวหน้าบอกว่าเสียงเครื่องจักรผิดปกติ",
+      "ဌာနစုမှူးက စက်၏အသံ ပုံမှန်နှင့်မတူဟု ပြောသည်။"
+    ],
+    "script": "工場で係長と作業員が話しています。機械は、いつもと何が違いますか。係長：スズキさん、機械の音がいつもと違いますね。作業員：はい、さっきから気になっていました。係長：すぐ機械を止めて、まず安全を確認してください。そのあと、私を呼んでください。作業員：はい。修理の人にも連絡しますか。係長：それは私がやります。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "電車は、空港まで何分かかりますか。",
+      "How many minutes does the train take to the airport?",
+      "Berapa menit kereta ke bandara?",
+      "Ilang minuto ang tren papunta sa paliparan?",
+      "รถไฟไปสนามบินใช้เวลากี่นาที",
+      "ရထားဖြင့် လေဆိပ်သို့ မိနစ်ဘယ်လောက်ကြာသနည်း။"
+    ],
+    "o": [
+      [
+        "30分",
+        "30 minutes",
+        "30 menit",
+        "30 minuto",
+        "30 นาที",
+        "မိနစ် ၃၀"
+      ],
+      [
+        "1時間",
+        "1 hour",
+        "1 jam",
+        "1 oras",
+        "1 ชั่วโมง",
+        "၁ နာရီ"
+      ],
+      [
+        "15分",
+        "15 minutes",
+        "15 menit",
+        "15 minuto",
+        "15 นาที",
+        "မိနစ် ၁၅"
+      ],
+      [
+        "2時間",
+        "2 hours",
+        "2 jam",
+        "2 oras",
+        "2 ชั่วโมง",
+        "၂ နာရီ"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "女の人は「電車なら30分で着きます」と言っています。バスは1時間です。",
+      "The woman says 'by train it takes 30 minutes'. The bus takes 1 hour.",
+      "Wanita berkata 'naik kereta 30 menit'. Bus butuh 1 jam.",
+      "Sinabi ng babae na 'kung tren, 30 minuto'. Ang bus ay 1 oras.",
+      "ผู้หญิงบอกว่าไปรถไฟใช้เวลา 30 นาที ส่วนรถบัสใช้ 1 ชั่วโมง",
+      "အမျိုးသမီးက ရထားဖြင့် မိနစ် ၃၀ ကြာသည်ဟု ပြောသည်။ ဘတ်စ်ကားက ၁ နာရီကြာသည်။"
+    ],
+    "script": "男の人と女の人が話しています。電車は、空港まで何分かかりますか。男：空港まで、バスで行きますか。女：バスは1時間かかりますよ。電車なら30分で着きます。男：でも、電車は乗りかえが2回あるから、荷物が重いと大変ですね。女：それならタクシーはどうですか。少し高いですが、駅の前から乗れます。男：そうしましょう。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "男の人は、どうして電車はよくないと言っていますか。",
+      "Why does the man say the train is not good?",
+      "Mengapa pria itu bilang kereta kurang baik?",
+      "Bakit sinasabi ng lalaki na hindi maganda ang tren?",
+      "ทำไมผู้ชายจึงบอกว่ารถไฟไม่ดี",
+      "အမျိုးသားက ရထားမကောင်းဟု ဘာကြောင့်ပြောသနည်း။"
+    ],
+    "o": [
+      [
+        "乗りかえが2回あるから",
+        "Because there are two transfers",
+        "Karena ada dua kali pindah",
+        "Dahil dalawang beses lilipat",
+        "เพราะต้องเปลี่ยนรถ 2 ครั้ง",
+        "ပြောင်းစီးရ ၂ ကြိမ်ရှိသောကြောင့်"
+      ],
+      [
+        "高いから",
+        "Because it is expensive",
+        "Karena mahal",
+        "Dahil mahal",
+        "เพราะแพง",
+        "စျေးကြီးသောကြောင့်"
+      ],
+      [
+        "時間がかかるから",
+        "Because it takes a long time",
+        "Karena lama",
+        "Dahil matagal",
+        "เพราะใช้เวลานาน",
+        "အချိန်ကြာသောကြောင့်"
+      ],
+      [
+        "駅が遠いから",
+        "Because the station is far",
+        "Karena stasiunnya jauh",
+        "Dahil malayo ang istasyon",
+        "เพราะสถานีอยู่ไกล",
+        "ဘူတာဝေးသောကြောင့်"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "男の人は「電車は乗りかえが2回あるから、荷物が重いと大変ですね」と言っています。",
+      "The man says 'the train has two transfers, so it is hard if the luggage is heavy'.",
+      "Pria itu berkata 'kereta harus pindah dua kali, jadi repot kalau barangnya berat'.",
+      "Sinabi ng lalaki na 'may dalawang lipat ang tren, kaya mahirap kung mabigat ang bagahe'.",
+      "ผู้ชายบอกว่ารถไฟต้องเปลี่ยน 2 ครั้ง ถ้าของหนักจะลำบาก",
+      "အမျိုးသားက ရထားတွင် ပြောင်းစီးရ ၂ ကြိမ်ရှိသဖြင့် ပစ္စည်းလေးလျှင် ခက်ခဲသည်ဟု ပြောသည်။"
+    ],
+    "script": "男の人と女の人が話しています。男の人は、どうして電車はよくないと言っていますか。男：空港まで、バスで行きますか。女：バスは1時間かかりますよ。電車なら30分で着きます。男：でも、電車は乗りかえが2回あるから、荷物が重いと大変ですね。女：それならタクシーはどうですか。少し高いですが、駅の前から乗れます。男：そうしましょう。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "熱は、何度ですか。",
+      "What is the patient's temperature?",
+      "Berapa suhu demam pasien?",
+      "Ilang digri ang lagnat ng pasyente?",
+      "ไข้กี่องศา",
+      "အဖျားဘယ်နှစ်ဒီဂရီရှိသနည်း။"
+    ],
+    "o": [
+      [
+        "37度5分",
+        "37.5 degrees",
+        "37,5 derajat",
+        "37.5 digri",
+        "37.5 องศา",
+        "၃၇.၅ ဒီဂရီ"
+      ],
+      [
+        "36度5分",
+        "36.5 degrees",
+        "36,5 derajat",
+        "36.5 digri",
+        "36.5 องศา",
+        "၃၆.၅ ဒီဂရီ"
+      ],
+      [
+        "38度",
+        "38 degrees",
+        "38 derajat",
+        "38 digri",
+        "38 องศา",
+        "၃၈ ဒီဂရီ"
+      ],
+      [
+        "39度5分",
+        "39.5 degrees",
+        "39,5 derajat",
+        "39.5 digri",
+        "39.5 องศา",
+        "၃၉.၅ ဒီဂရီ"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "医者は「熱は37度5分ですね」と言っています。",
+      "The doctor says 'your temperature is 37.5'.",
+      "Dokter berkata 'suhu Anda 37,5 derajat'.",
+      "Sinabi ng doktor na '37.5 ang lagnat mo'.",
+      "แพทย์บอกว่าไข้ 37.5 องศา",
+      "ဆရာဝန်က အဖျား ၃၇.၅ ဒီဂရီဟု ပြောသည်။"
+    ],
+    "script": "病院で医者と患者が話しています。熱は、何度ですか。医者：熱は37度5分ですね。のどは痛いですか。患者：はい、少し痛いです。医者：では、先にレントゲンを撮りましょう。そのあとで薬を出します。患者：分かりました。医者：レントゲンは2階です。その前に、受付で番号札をもらってください。"
+  },
+  {
+    "c": "kadai",
+    "q": [
+      "薬は、いつ出ますか。",
+      "When will the medicine be given?",
+      "Kapan obat diberikan?",
+      "Kailan ibibigay ang gamot?",
+      "จะได้รับยาเมื่อไร",
+      "ဆေးကို ဘယ်အချိန်ပေးမည်နည်း။"
+    ],
+    "o": [
+      [
+        "レントゲンを撮ったあと",
+        "After the X-ray",
+        "Setelah rontgen",
+        "Pagkatapos ng X-ray",
+        "หลังจากเอกซเรย์",
+        "ဓာတ်မှန်ရိုက်ပြီးနောက်"
+      ],
+      [
+        "レントゲンを撮る前",
+        "Before the X-ray",
+        "Sebelum rontgen",
+        "Bago ang X-ray",
+        "ก่อนเอกซเรย์",
+        "ဓာတ်မှန်မရိုက်မီ"
+      ],
+      [
+        "番号札をもらう前",
+        "Before getting the number ticket",
+        "Sebelum mengambil nomor antrean",
+        "Bago kumuha ng number ticket",
+        "ก่อนรับบัตรคิว",
+        "နံပါတ်ကတ်မယူမီ"
+      ],
+      [
+        "2階に行く前",
+        "Before going to the 2nd floor",
+        "Sebelum ke lantai 2",
+        "Bago pumunta sa 2nd floor",
+        "ก่อนขึ้นชั้น 2",
+        "ဒုတိယထပ်မသွားမီ"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "医者は「先にレントゲンを撮りましょう。そのあとで薬を出します」と言っています。",
+      "The doctor says 'let's take an X-ray first, then I'll give you the medicine'.",
+      "Dokter berkata 'rontgen dulu, setelah itu saya beri obat'.",
+      "Sinabi ng doktor na 'mag-X-ray muna tayo, saka ko ibibigay ang gamot'.",
+      "แพทย์บอกว่าเอกซเรย์ก่อน แล้วจึงจ่ายยา",
+      "ဆရာဝန်က ဓာတ်မှန်အရင်ရိုက်ပြီးမှ ဆေးပေးမည်ဟု ပြောသည်။"
+    ],
+    "script": "病院で医者と患者が話しています。薬は、いつ出ますか。医者：熱は37度5分ですね。のどは痛いですか。患者：はい、少し痛いです。医者：では、先にレントゲンを撮りましょう。そのあとで薬を出します。患者：分かりました。医者：レントゲンは2階です。その前に、受付で番号札をもらってください。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "ごみ袋は、どこにありますか。",
+      "Where are the garbage bags?",
+      "Di mana kantong sampahnya?",
+      "Nasaan ang mga garbage bag?",
+      "ถุงขยะอยู่ที่ไหน",
+      "အမှိုက်အိတ်များ ဘယ်မှာရှိသနည်း။"
+    ],
+    "o": [
+      [
+        "台所の下の棚",
+        "The shelf under the kitchen",
+        "Rak di bawah dapur",
+        "Ang shelf sa ilalim ng kusina",
+        "ชั้นใต้ครัว",
+        "မီးဖိုချောင်အောက်ရှိ စင်"
+      ],
+      [
+        "玄関",
+        "The entrance",
+        "Pintu masuk",
+        "Ang pasukan",
+        "ทางเข้าบ้าน",
+        "အိမ်ဝင်ပေါက်"
+      ],
+      [
+        "冷蔵庫の中",
+        "Inside the refrigerator",
+        "Di dalam kulkas",
+        "Sa loob ng ref",
+        "ในตู้เย็น",
+        "ရေခဲသေတ္တာထဲ"
+      ],
+      [
+        "部屋の隅",
+        "The corner of the room",
+        "Sudut ruangan",
+        "Sa sulok ng kuwarto",
+        "มุมห้อง",
+        "အခန်းထောင့်"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "女の人は「台所の下の棚にあるよ」と言っています。",
+      "The woman says 'they are on the shelf under the kitchen'.",
+      "Wanita berkata 'ada di rak bawah dapur'.",
+      "Sinabi ng babae na 'nasa shelf sa ilalim ng kusina'.",
+      "ผู้หญิงบอกว่าอยู่ที่ชั้นใต้ครัว",
+      "အမျိုးသမီးက မီးဖိုချောင်အောက်ရှိ စင်ပေါ်တွင်ရှိသည်ဟု ပြောသည်။"
+    ],
+    "script": "男の人と女の人が話しています。ごみ袋は、どこにありますか。女：明日は燃えるごみの日だから、今夜のうちにごみをまとめておいてね。男：袋はどこにありますか。女：台所の下の棚にあるよ。男：分かりました。ごみは玄関に出しておけばいいですか。女：ううん、朝、出してね。夜に出すと、カラスが来るから。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "ごみは、いつ出しますか。",
+      "When will the garbage be put out?",
+      "Kapan sampah dikeluarkan?",
+      "Kailan ilalabas ang basura?",
+      "จะเอาขยะไปทิ้งเมื่อไร",
+      "အမှိုက်ကို ဘယ်အချိန်ထုတ်မည်နည်း။"
+    ],
+    "o": [
+      [
+        "あしたの朝",
+        "Tomorrow morning",
+        "Besok pagi",
+        "Bukas ng umaga",
+        "เช้าวันพรุ่งนี้",
+        "မနက်ဖြန်မနက်"
+      ],
+      [
+        "今夜",
+        "Tonight",
+        "Malam ini",
+        "Ngayong gabi",
+        "คืนนี้",
+        "ယနေ့ည"
+      ],
+      [
+        "あしたの夜",
+        "Tomorrow night",
+        "Besok malam",
+        "Bukas ng gabi",
+        "คืนพรุ่งนี้",
+        "မနက်ဖြန်ည"
+      ],
+      [
+        "今日の昼",
+        "This afternoon",
+        "Siang ini",
+        "Ngayong tanghali",
+        "ตอนเที่ยงวันนี้",
+        "ယနေ့နေ့လယ်"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "女の人は「朝、出してね。夜に出すと、カラスが来るから」と言っています。",
+      "The woman says 'put it out in the morning. If you put it out at night, crows will come'.",
+      "Wanita berkata 'keluarkan pagi hari. Kalau malam, gagak akan datang'.",
+      "Sinabi ng babae na 'ilabas mo sa umaga. Kapag sa gabi, darating ang mga uwak'.",
+      "ผู้หญิงบอกว่าให้เอาไปทิ้งตอนเช้า ถ้าทิ้งตอนกลางคืนอีกาจะมา",
+      "အမျိုးသမီးက မနက်မှ ထုတ်ရန်၊ ညထုတ်လျှင် ကျီးကန်းများလာမည်ဟု ပြောသည်။"
+    ],
+    "script": "男の人と女の人が話しています。ごみは、いつ出しますか。女：明日は燃えるごみの日だから、今夜のうちにごみをまとめておいてね。男：袋はどこにありますか。女：台所の下の棚にあるよ。男：分かりました。ごみは玄関に出しておけばいいですか。女：ううん、朝、出してね。夜に出すと、カラスが来るから。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "包丁は、どうしますか。",
+      "What about the kitchen knife?",
+      "Bagaimana dengan pisau dapurnya?",
+      "Ano ang gagawin sa kutsilyo?",
+      "ส่วนมีดทำครัวต้องทำอย่างไร",
+      "ထမင်းချက်ဓားကိုတော့ ဘယ်လိုလုပ်ရမည်နည်း။"
+    ],
+    "o": [
+      [
+        "学校のものを使う",
+        "Use the school's",
+        "Memakai milik sekolah",
+        "Gagamitin ang sa paaralan",
+        "ใช้ของโรงเรียน",
+        "ကျောင်းကဟာကို သုံးမည်"
+      ],
+      [
+        "自分で持ってくる",
+        "Bring your own",
+        "Membawa sendiri",
+        "Magdadala ng sarili",
+        "เอามาเอง",
+        "ကိုယ်တိုင်ယူလာမည်"
+      ],
+      [
+        "買ってくる",
+        "Buy one",
+        "Membeli",
+        "Bibili",
+        "ซื้อมา",
+        "ဝယ်လာမည်"
+      ],
+      [
+        "友だちに借りる",
+        "Borrow from a friend",
+        "Meminjam dari teman",
+        "Hihiram sa kaibigan",
+        "ยืมจากเพื่อน",
+        "သူငယ်ချင်းဆီမှ ငှားမည်"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "先生は「包丁は学校のものを使います。持ってこなくていいです」と言っています。",
+      "The teacher says 'we use the school's knives. You don't need to bring one'.",
+      "Guru berkata 'pisau memakai milik sekolah. Tidak perlu dibawa'.",
+      "Sinabi ng guro na 'gagamitin ang kutsilyo ng paaralan. Hindi na kailangang magdala'.",
+      "ครูบอกว่าใช้มีดของโรงเรียน ไม่ต้องเอามา",
+      "ဆရာက ဓားကို ကျောင်းကဟာသုံးမည်၊ မယူလာလည်းရသည်ဟု ပြောသည်။"
+    ],
+    "script": "学校で先生と学生が話しています。包丁は、どうしますか。先生：あしたは調理実習ですね。エプロンと三角巾を持ってきてください。学生：はい。包丁も必要ですか。先生：包丁は学校のものを使います。持ってこなくていいです。学生：分かりました。お金はいりますか。先生：材料費が300円です。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "材料費は、いくらですか。",
+      "How much is the cost of ingredients?",
+      "Berapa biaya bahannya?",
+      "Magkano ang gastos sa sangkap?",
+      "ค่าวัตถุดิบเท่าไร",
+      "ပစ္စည်းကုန်ကျစရိတ်က ဘယ်လောက်ရှိသနည်း။"
+    ],
+    "o": [
+      [
+        "300円",
+        "300 yen",
+        "300 yen",
+        "300 yen",
+        "300 เยน",
+        "ယန်း ၃၀၀"
+      ],
+      [
+        "500円",
+        "500 yen",
+        "500 yen",
+        "500 yen",
+        "500 เยน",
+        "ယန်း ၅၀၀"
+      ],
+      [
+        "200円",
+        "200 yen",
+        "200 yen",
+        "200 yen",
+        "200 เยน",
+        "ယန်း ၂၀၀"
+      ],
+      [
+        "1,000円",
+        "1,000 yen",
+        "1.000 yen",
+        "1,000 yen",
+        "1,000 เยน",
+        "ယန်း ၁,၀၀၀"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "先生は「材料費が300円です」と言っています。",
+      "The teacher says 'the cost of ingredients is 300 yen'.",
+      "Guru berkata 'biaya bahan 300 yen'.",
+      "Sinabi ng guro na 'ang gastos sa sangkap ay 300 yen'.",
+      "ครูบอกว่าค่าวัตถุดิบ 300 เยน",
+      "ဆရာက ပစ္စည်းကုန်ကျစရိတ် ယန်း ၃၀၀ ဖြစ်သည်ဟု ပြောသည်။"
+    ],
+    "script": "学校で先生と学生が話しています。材料費は、いくらですか。先生：あしたは調理実習ですね。エプロンと三角巾を持ってきてください。学生：はい。包丁も必要ですか。先生：包丁は学校のものを使います。持ってこなくていいです。学生：分かりました。お金はいりますか。先生：材料費が300円です。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "客は、最初に何色のシャツのサイズを聞きましたか。",
+      "What color shirt did the customer first ask about the size of?",
+      "Kemeja warna apa yang pertama kali ditanyakan ukurannya oleh pelanggan?",
+      "Anong kulay ng damit ang unang tinanong ng customer ang size?",
+      "ลูกค้าถามไซซ์เสื้อสีอะไรก่อน",
+      "ဖောက်သည်က ပထမဆုံး ဘာအရောင်ရှပ်၏ အရွယ်အစားကို မေးခဲ့သနည်း။"
+    ],
+    "o": [
+      [
+        "白",
+        "White",
+        "Putih",
+        "Puti",
+        "สีขาว",
+        "အဖြူ"
+      ],
+      [
+        "青",
+        "Blue",
+        "Biru",
+        "Asul",
+        "สีฟ้า/น้ำเงิน",
+        "အပြာ"
+      ],
+      [
+        "黒",
+        "Black",
+        "Hitam",
+        "Itim",
+        "สีดำ",
+        "အမည်း"
+      ],
+      [
+        "赤",
+        "Red",
+        "Merah",
+        "Pula",
+        "สีแดง",
+        "အနီ"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "客は「この白いシャツ、Mサイズはありますか」と聞きました。そのあと青を買いました。",
+      "The customer asked 'do you have this white shirt in size M?' and then bought the blue one.",
+      "Pelanggan bertanya 'kemeja putih ini ada ukuran M?' lalu membeli yang biru.",
+      "Tinanong ng customer 'may size M ba itong puting damit?' at bumili ng asul.",
+      "ลูกค้าถามเสื้อสีขาวไซซ์ M ก่อน แล้วจึงซื้อสีน้ำเงิน",
+      "ဖောက်သည်က ဤအဖြူရှပ် M ဆိုက်ရှိလားမေးပြီး နောက်ဆုံးတွင် အပြာကိုဝယ်သည်။"
+    ],
+    "script": "お店で客と店員が話しています。客は、最初に何色のシャツのサイズを聞きましたか。客：すみません、この白いシャツ、Mサイズはありますか。店員：申し訳ありません、Mは今ありません。Lならあります。客：Lは大きいですね。じゃ、同じ形の青いのはどうですか。店員：青はMがあります。客：じゃ、青のMをください。"
+  },
+  {
+    "c": "point",
+    "q": [
+      "二人は、何をしに行きますか。",
+      "What are the two going to do?",
+      "Mereka berdua pergi untuk apa?",
+      "Ano ang pupuntahan ng dalawa?",
+      "ทั้งสองคนจะไปทำอะไร",
+      "နှစ်ယောက်သည် ဘာလုပ်ရန် သွားမည်နည်း။"
+    ],
+    "o": [
+      [
+        "映画を見に行く",
+        "Go to see a movie",
+        "Pergi menonton film",
+        "Manood ng sine",
+        "ไปดูหนัง",
+        "ရုပ်ရှင်ကြည့်ရန်သွားမည်"
+      ],
+      [
+        "買い物に行く",
+        "Go shopping",
+        "Pergi berbelanja",
+        "Mamili",
+        "ไปซื้อของ",
+        "ဈေးဝယ်သွားမည်"
+      ],
+      [
+        "食事に行く",
+        "Go to eat",
+        "Pergi makan",
+        "Kumain sa labas",
+        "ไปกินข้าว",
+        "အစာစားသွားမည်"
+      ],
+      [
+        "旅行に行く",
+        "Go on a trip",
+        "Pergi berwisata",
+        "Maglakbay",
+        "ไปเที่ยว",
+        "ခရီးထွက်မည်"
+      ]
+    ],
+    "a": 0,
+    "e": [
+      "男の人は「今度の土曜日、映画を見に行きませんか」と言っています。",
+      "The man says 'would you like to go see a movie this Saturday?'",
+      "Pria itu berkata 'Sabtu ini mau menonton film?'",
+      "Sinabi ng lalaki na 'manood tayo ng sine ngayong Sabado?'",
+      "ผู้ชายชวนไปดูหนังวันเสาร์นี้",
+      "အမျိုးသားက ယခုစနေနေ့တွင် ရုပ်ရှင်ကြည့်သွားကြမလားဟု ပြောသည်။"
+    ],
+    "script": "男の人と女の人が話しています。二人は、何をしに行きますか。男：今度の土曜日、映画を見に行きませんか。女：いいですね。映画館の前で待ち合わせしましょうか。男：映画館は日曜日は人が多いけど、土曜日も混みますよ。駅の改札口のほうが分かりやすいと思います。女：そうですね。じゃ、駅の改札口で。"
+  }
+];
 const N4_ADDITIONS = [
   { dokkai: DATA_DOKKAI_N4_2 }, // 第1弾: 読解20問(2026年10月): Q362〜Q381
   { bunpo: DATA_BUNPO_N4_2 },   // 第2弾: 文法40問(2026年10月): Q382〜Q421
@@ -6947,7 +8054,8 @@ const N4_ADDITIONS = [
   { dokkai: DATA_DOKKAI_N4_11 }, // 第11弾: 読解15問(短文・中文)(2026年11月): Q772〜Q786
   { dokkai: DATA_DOKKAI_N4_12 }, // 第12弾: 読解15問(短文・中文)(2026年11月): Q787〜Q801
   { choukai: DATA_CHOUKAI_N4_13 }, // 第13弾: 聴解15問(課題・ポイント・発話)(2026年11月): Q802〜Q816
-  { choukai: DATA_CHOUKAI_N4_14 } // 第14弾: 聴解15問(課題・ポイント・発話・即時応答)(2026年11月): Q817〜Q831
+  { choukai: DATA_CHOUKAI_N4_14 }, // (第14弾)
+  { choukai: DATA_CHOUKAI_N4_15 } // 第14弾: 聴解15問(課題・ポイント・発話・即時応答)(2026年11月): Q817〜Q831
 ];
 N4_ADDITIONS.forEach(batch=>{
   Object.keys(batch).forEach(subj=>{
@@ -7440,9 +8548,7 @@ async function backfillPostRows(path, rows){
 async function backfillLocalToServer(){
   if(!AUTH.session || !AUTH.student) return;
   const sid = AUTH.student.id;
-  // v2(2026/12/22): 端末の確認で保存が拒否され、記録が端末にだけ残った人がいたため、もう一度だけ送り直す。
-  // (v1で「送り直し済み」の印が付いていても、v2の印が無ければ、アプリを開いたとき1回だけ実行する。サーバーより端末のほうが多い分だけを送るので、上書きの心配はない)
-  const flagKey = "ntic_backfill_v2__" + sid;
+  const flagKey = "ntic_backfill_v1__" + sid;
   try{ if(localStorage.getItem(flagKey)) return; }catch(e){ return; }
   const company = AUTH.student.company_id || "";
   const levels = [["n4", ""], ["n3", "_n3"], ["n2", "_n2"]];
